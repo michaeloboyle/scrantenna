@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T11:03:50.544198",
-  "source_file": "../data/daily/scranton_news_2026-11-29.json",
-  "total_shorts": 9,
-  "total_duration": 72,
+  "generated_at": "2026-11-30T11:05:02.934313",
+  "source_file": "../data/daily/scranton_news_2026-11-30.json",
+  "total_shorts": 11,
+  "total_duration": 88,
   "has_svo": false,
   "shorts": [
     {
@@ -577,19 +577,33 @@
     },
     {
       "id": "short_7",
-      "title": "Raices Community Hub opens in Scranton",
-      "title_distilled": "Raices Community Hub opens in Scranton.",
-      "description": "A ribbon-cutting ceremony opened the Raices Community Hub, allowing neighbors to see the space and learn about the resources it provides.",
+      "title": "14th annual Buy Local Holiday Market returns to Scranton",
+      "title_distilled": "14th annual Buy Local Holiday Market returns to Scranton.",
+      "description": "The holiday market featured over 95 vendors selling handcrafted and locally made items",
       "description_distilled": "",
-      "content": "A ribbon-cutting ceremony opened the Raices Community Hub, allowing neighbors to see the space and learn about the resources it provides.",
-      "content_distilled": "ribbon-cutting ceremony opened the Raices Community Hub, allowing neighbors to see the space and learn about the resources it provides.",
+      "content": "The holiday market featured over 95 vendors selling handcrafted and locally made items",
+      "content_distilled": "holiday market featured over 95 vendors selling handcrafted and locally made items.",
       "graph": {
         "entities": [
           {
-            "name": "Raices Community",
+            "name": "Buy Local",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/raices-community.md",
+            "file_path": "../entities/people/buy-local.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Holiday Market",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/holiday-market.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton The",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/scranton-the.md",
             "resolution_method": "new_entity"
           },
           {
@@ -600,20 +614,8 @@
             "resolution_method": "new_entity"
           }
         ],
-        "relationships": [
-          {
-            "from": "Raices Community",
-            "to": "Scranton",
-            "type": "OPENED",
-            "verb": "opened"
-          },
-          {
-            "from": "Raices Community",
-            "to": "Scranton",
-            "type": "LOCATED_IN"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Raices C</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPENED</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text></svg>",
+        "relationships": [],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Buy Loca</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Holiday </text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -624,13 +626,15 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Raices Community": "../entities/people/raices-community.md",
+          "Buy Local": "../entities/people/buy-local.md",
+          "Holiday Market": "../entities/people/holiday-market.md",
+          "Scranton The": "../entities/people/scranton-the.md",
           "Scranton": "../entities/locations/scranton.md"
         }
       },
       "source": "Wnep",
-      "publishedAt": "2026-11-28T23:54:15",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/raices-community-hub-opens-scranton-lackawanna-county-ribbon-cutting/523-a8306749-34f1-40e4-8013-6e9dc682ead2",
+      "publishedAt": "2026-11-30T01:45:35",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/buy-local-holiday-market-returns-to-scranton-lackawanna-county/523-7fc17b30-ad15-4728-aa1f-00a29675d577",
       "urlToImage": "",
       "duration": 10000,
       "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
@@ -638,30 +642,30 @@
     },
     {
       "id": "short_8",
-      "title": "Nonprofit celebrates opening of new home with ribbon-cutting",
-      "title_distilled": "Nonprofit celebrates opening of new home with ribbon-cutting.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 The nonprofit organization Giving Back to the Community celebrated the opening of its new home Saturday with a ribbon-cutting ceremony along Cedar Avenue in Scranton. Community members gathered inside the Lackawanna County facility for the celebration, which featured flags, balloons and a chance to reflect on the organization's growth over [...]",
+      "title": "14th annual Holiday Market returns to Scranton Cultural Center",
+      "title_distilled": "14th annual Holiday Market returns to Scranton Cultural Center.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Hundreds of shoppers gathered at the Scranton Cultural Center on Sunday for the 14th annual Holiday Market in Lackawanna County. The holiday event hosted more than 95 vendors spread across all five floors of the facility. For an admission fee of $5, visitors could browse through offerings ranging from handmade [...]",
       "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 The nonprofit organization Giving Back to the Community celebrated the opening of its new home Saturday with a ribbon-cutting ceremony along Cedar Avenue in Scranton. Community members gathered inside the Lackawanna County facility for the celebration, which featured flags, balloons and a chance to reflect on the organization's growth over [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 The nonprofit organization Giving Back to the Community celebrated the opening of its new home Saturday with a ribbon-cutting ceremony along Cedar Avenue in Scranton.",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Hundreds of shoppers gathered at the Scranton Cultural Center on Sunday for the 14th annual Holiday Market in Lackawanna County. The holiday event hosted more than 95 vendors spread across all five floors of the facility. For an admission fee of $5, visitors could browse through offerings ranging from handmade [...]",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Hundreds of shoppers gathered at the Scranton Cultural Center on Sunday for the 14th annual Holiday Market in Lackawanna County.",
       "graph": {
         "entities": [
           {
-            "name": "Giving Back",
+            "name": "Holiday Market",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/giving-back.md",
+            "file_path": "../entities/people/holiday-market.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Cedar Avenue",
+            "name": "Scranton Cultural",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/cedar-avenue.md",
+            "file_path": "../entities/people/scranton-cultural.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "SCRANTON",
+            "name": "Scranton",
             "type": "LOCATION",
             "confidence": 0.5,
             "file_path": "../entities/locations/scranton.md",
@@ -675,10 +679,79 @@
             "resolution_method": "new_entity"
           },
           {
-            "name": "ceremony along Cedar Avenue",
+            "name": "WBRE",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wbre.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WYOU",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wyou.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "LACKAWANNA COUNTY",
+            "to": "Scranton",
+            "type": "LOCATED_NEAR"
+          },
+          {
+            "from": "WBRE",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "WYOU",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Holiday </text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"150\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"250\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Holiday Market": "../entities/people/holiday-market.md",
+          "Scranton Cultural": "../entities/people/scranton-cultural.md",
+          "Scranton": "../entities/locations/scranton.md",
+          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
+          "WBRE": "../entities/organizations/wbre.md",
+          "WYOU": "../entities/organizations/wyou.md"
+        }
+      },
+      "source": "Wbre",
+      "publishedAt": "2026-11-29T23:26:58",
+      "url": "https://www.2822news.com/news/local-news/14th-annual-holiday-market-returns-to-scranton-cultural-center/",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
+      "animation_delay": 0.8
+    },
+    {
+      "id": "short_9",
+      "title": "Thanksgiving blackout disrupts holiday weekend",
+      "title_distilled": "Thanksgiving blackout disrupts holiday weekend.",
+      "description": "CLARKS SUMMIT, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 More than 3,000 PPL customers remain without electricity following power outages that began on Thanksgiving. Repair crews have spent several days work...",
+      "description_distilled": "",
+      "content": "CLARKS SUMMIT, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 More than 3,000 PPL customers remain without electricity following power outages that began on Thanksgiving. Repair crews have spent several days work...",
+      "content_distilled": "CLARKS SUMMIT, LACKAWANNA COUNTY  \u2014 More than 3,000 PPL customers remain without electricity following power outages that began on Thanksgiving.",
+      "graph": {
+        "entities": [
+          {
+            "name": "LACKAWANNA COUNTY",
             "type": "LOCATION",
             "confidence": 0.5,
-            "file_path": "../entities/locations/ceremony-along-cedar-avenue.md",
+            "file_path": "../entities/locations/lackawanna-county.md",
             "resolution_method": "new_entity"
           },
           {
@@ -696,26 +769,15 @@
             "resolution_method": "new_entity"
           },
           {
-            "name": "Community members gathered inside the Lackawanna County facility for the celebration",
+            "name": "Thanksgiving blackout disrupts holiday weekend CLARKS SUMMIT",
             "type": "EVENT",
             "confidence": 0.5,
-            "file_path": "../entities/events/community-members-gathered-inside-the-lackawanna-county-facility-for-the-celebration.md",
+            "file_path": "../entities/events/thanksgiving-blackout-disrupts-holiday-weekend-clarks-summit.md",
             "resolution_method": "new_entity"
           }
         ],
-        "relationships": [
-          {
-            "from": "Cedar Avenue",
-            "to": "SCRANTON",
-            "type": "LOCATED_IN"
-          },
-          {
-            "from": "LACKAWANNA COUNTY",
-            "to": "Community members gathered inside the Lackawanna County facility for the celebration",
-            "type": "OCCURS_DURING"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Giving B</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Cedar Av</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">ceremony</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"150\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text></svg>",
+        "relationships": [],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#AB47BC\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Thanksgi</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">EVENT</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -726,23 +788,84 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Giving Back": "../entities/people/giving-back.md",
-          "Cedar Avenue": "../entities/people/cedar-avenue.md",
-          "SCRANTON": "../entities/locations/scranton.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "ceremony along Cedar Avenue": "../entities/locations/ceremony-along-cedar-avenue.md",
           "WBRE": "../entities/organizations/wbre.md",
           "WYOU": "../entities/organizations/wyou.md",
-          "Community members gathered inside the Lackawanna County facility for the celebration": "../entities/events/community-members-gathered-inside-the-lackawanna-county-facility-for-the-celebration.md"
+          "Thanksgiving blackout disrupts holiday weekend CLARKS SUMMIT": "../entities/events/thanksgiving-blackout-disrupts-holiday-weekend-clarks-summit.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-11-28T23:55:55",
-      "url": "https://www.2822news.com/news/local-news/nonprofit-celebrates-opening-of-new-home-with-ribbon-cutting/",
+      "publishedAt": "2026-11-29T23:23:40",
+      "url": "https://www.2822news.com/news/local-news/thanksgiving-blackout-disrupts-holiday-weekend/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
-      "animation_delay": 0.8
+      "background_gradient": "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)",
+      "animation_delay": 0.9
+    },
+    {
+      "id": "short_10",
+      "title": "Homeward bound drivers encounter packed highways",
+      "title_distilled": "Homeward bound drivers encounter packed highways.",
+      "description": "(WBRE/WYOU) \u2014 Drivers are encountering packed highways Sunday evening on what is considered the busiest travel day of the entire Thanksgiving holiday weekend. According to the American Automobile A...",
+      "description_distilled": "",
+      "content": "(WBRE/WYOU) \u2014 Drivers are encountering packed highways Sunday evening on what is considered the busiest travel day of the entire Thanksgiving holiday weekend. According to the American Automobile A...",
+      "content_distilled": " \u2014 Drivers are encountering packed highways Sunday evening on what is considered the busiest travel day of the entire Thanksgiving holiday weekend.",
+      "graph": {
+        "entities": [
+          {
+            "name": "American Automobile",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/american-automobile.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Pennsylvania",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/pennsylvania.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WBRE",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wbre.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WYOU",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wyou.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">American</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "American Automobile": "../entities/people/american-automobile.md",
+          "Pennsylvania": "../entities/locations/pennsylvania.md",
+          "WBRE": "../entities/organizations/wbre.md",
+          "WYOU": "../entities/organizations/wyou.md"
+        }
+      },
+      "source": "Wbre",
+      "publishedAt": "2026-11-29T23:14:49",
+      "url": "https://www.2822news.com/news/local-news/homebound-drivers-encounter-packed-highways/",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "animation_delay": 1.0
     }
   ]
 }
