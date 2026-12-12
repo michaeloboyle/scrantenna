@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T11:04:48.154090",
-  "source_file": "../data/daily/scranton_news_2026-12-11.json",
-  "total_shorts": 8,
-  "total_duration": 64,
+  "generated_at": "2026-12-12T11:04:19.881187",
+  "source_file": "../data/daily/scranton_news_2026-12-12.json",
+  "total_shorts": 9,
+  "total_duration": 72,
   "has_svo": false,
   "shorts": [
     {
@@ -164,6 +164,116 @@
     },
     {
       "id": "short_2",
+      "title": "Old Linoleum Came Out and Chevron Tiles Changed the Look of This 1935 Cabin\u2019s Kitchen",
+      "title_distilled": "Old Linoleum Came Out and Chevron Tiles Changed the Look of This 1935 Cabin\u2019s Kitchen.",
+      "description": "Built in 1935, a lakeside cabin in northeastern Pennsylvania had undergone several additions over the years, including an expansion of its kitchen. The owners are renovating the property in stages, with the replacement of the linoleum flooring taking place be\u2026",
+      "description_distilled": "",
+      "content": "Built in 1935, a lakeside cabin in northeastern Pennsylvania had undergone several additions over the years, including an expansion of its kitchen. The owners are renovating the property in stages, with the replacement of the linoleum flooring taking place be\u2026",
+      "content_distilled": "Built in 1935, a lakeside cabin in northeastern Pennsylvania had undergone several additions over the years, including an expansion of its kitchen.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Old Linoleum",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/old-linoleum.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Came Out",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/came-out.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Chevron Tiles",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/chevron-tiles.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Kitchen Built",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/kitchen-built.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Pennsylvania",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/pennsylvania.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "Old Linoleum",
+            "to": "Chevron Tiles",
+            "type": "CAME",
+            "verb": "came"
+          },
+          {
+            "from": "Old Linoleum",
+            "to": "Kitchen Built",
+            "type": "CAME",
+            "verb": "came"
+          },
+          {
+            "from": "Old Linoleum",
+            "to": "Pennsylvania",
+            "type": "CAME",
+            "verb": "came"
+          },
+          {
+            "from": "Old Linoleum",
+            "to": "Pennsylvania",
+            "type": "BUILT",
+            "verb": "built"
+          },
+          {
+            "from": "Came Out",
+            "to": "Pennsylvania",
+            "type": "BUILT",
+            "verb": "built"
+          },
+          {
+            "from": "Chevron Tiles",
+            "to": "Pennsylvania",
+            "type": "BUILT",
+            "verb": "built"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Old Lino</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Came Out</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Chevron </text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Kitchen </text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">CAME</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">CAME</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">CAME</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">BUILT</text><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">BUILT</text><line x1=\"250\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">BUILT</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Old Linoleum": "../entities/people/old-linoleum.md",
+          "Came Out": "../entities/people/came-out.md",
+          "Chevron Tiles": "../entities/people/chevron-tiles.md",
+          "Kitchen Built": "../entities/people/kitchen-built.md",
+          "Pennsylvania": "../entities/locations/pennsylvania.md"
+        }
+      },
+      "source": "Homedit.com",
+      "publishedAt": "2026-12-11T08:27:29Z",
+      "url": "https://www.homedit.com/old-linoleum-came-out-and-chevron-tiles-changed-the-look-of-this-1935-cabins-kitchen/",
+      "urlToImage": "https://cdn.homedit.com/wp-content/uploads/2026/12/The-Old-Linoleum-and-Damaged-Subfloor-Came-Out.jpg",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+      "animation_delay": 0.2
+    },
+    {
+      "id": "short_3",
       "title": "HS SOFTBALL: Worobey, Cawley take over at Scranton Prep, Honesdale",
       "title_distilled": "HS SOFTBALL: Worobey, Cawley take over at Scranton Prep, Honesdale.",
       "description": "A pair of former Lackawanna League softball standouts recently were promoted from assistant coach at their respective programs to head coach. Karissa Worobey is in charge at Scranton Prep, while Lauren Cawley takes over at Honesdale. \u201cI\u2019m very excited to be p\u2026",
@@ -243,24 +353,188 @@
       "url": "https://www.thetimes-tribune.com/2026/11/12/hs-softball-worobey-cawley-take-over-at-scranton-prep-honesdale/",
       "urlToImage": null,
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-      "animation_delay": 0.2
+      "background_gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
+      "animation_delay": 0.30000000000000004
     },
     {
-      "id": "short_3",
-      "title": "Arrest made after stolen car damages little league field",
-      "title_distilled": "Arrest made after stolen car damages little league field.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Police have arrested a man who they say drove a stolen car into a little league field, causing severe damage. Police arrested 26-year-old Jacob Michael McDonnell of Swoyersville in connection with a vehicle theft on Dec. 6. Investigators say McDonnell is suspected of stealing a vehicle from a parking lot [...]",
+      "id": "short_4",
+      "title": "Baking spirits bright in Lackawanna County",
+      "title_distilled": "Baking spirits bright in Lackawanna County.",
+      "description": "Minooka Pastry Shop in Scranton is gearing up for the Christmas rush, filling hundreds of special orders daily.",
       "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Police have arrested a man who they say drove a stolen car into a little league field, causing severe damage. Police arrested 26-year-old Jacob Michael McDonnell of Swoyersville in connection with a vehicle theft on Dec. 6. Investigators say McDonnell is suspected of stealing a vehicle from a parking lot [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Police have arrested a man who they say drove a stolen car into a little league field, causing severe damage.",
+      "content": "Minooka Pastry Shop in Scranton is gearing up for the Christmas rush, filling hundreds of special orders daily.",
+      "content_distilled": "Minooka Pastry Shop in Scranton is gearing up for the Christmas rush, filling hundreds of special orders daily.",
       "graph": {
         "entities": [
           {
-            "name": "Jacob Michael",
+            "name": "Minooka Pastry",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/jacob-michael.md",
+            "file_path": "../entities/people/minooka-pastry.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Lackawanna County",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/lackawanna-county.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "Minooka Pastry",
+            "to": "Scranton",
+            "type": "LOCATED_IN"
+          },
+          {
+            "from": "Lackawanna County",
+            "to": "Scranton",
+            "type": "LOCATED_NEAR"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Minooka </text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Lackawan</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text><line x1=\"250\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Minooka Pastry": "../entities/people/minooka-pastry.md",
+          "Scranton": "../entities/locations/scranton.md",
+          "Lackawanna County": "../entities/locations/lackawanna-county.md"
+        }
+      },
+      "source": "Wnep",
+      "publishedAt": "2026-12-11T13:35:47",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/baking-spirits-bright-in-lackawanna-county-minooka-cookies-pastry-nikki-krize/523-b6e228b3-cd08-464d-becc-d972935b1b5a",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
+      "animation_delay": 0.4
+    },
+    {
+      "id": "short_5",
+      "title": "Kris Kringle Market to return to Olyphant",
+      "title_distilled": "Kris Kringle Market to return to Olyphant.",
+      "description": "OLYPHANT, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 An annual tradition celebrating the holidays will return to Lackawanna County over the weekend. The Kris Kringle Market is set to begin Saturday morning in Olyphant with loads of holiday fun in store. People can expect carriage rides, live entertainment, a parade and, of course, a visit from Saint Nick. [...]",
+      "description_distilled": "",
+      "content": "OLYPHANT, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 An annual tradition celebrating the holidays will return to Lackawanna County over the weekend. The Kris Kringle Market is set to begin Saturday morning in Olyphant with loads of holiday fun in store. People can expect carriage rides, live entertainment, a parade and, of course, a visit from Saint Nick. [...]",
+      "content_distilled": "OLYPHANT, LACKAWANNA COUNTY  \u2014 An annual tradition celebrating the holidays will return to Lackawanna County over the weekend.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Kris Kringle",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/kris-kringle.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "The Kris",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/the-kris.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Kringle Market",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/kringle-market.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Saint Nick",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/saint-nick.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "LACKAWANNA COUNTY",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/lackawanna-county.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WBRE",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wbre.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WYOU",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wyou.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Kris Kri</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Kris</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Kringle </text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Saint Ni</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Kris Kringle": "../entities/people/kris-kringle.md",
+          "The Kris": "../entities/people/the-kris.md",
+          "Kringle Market": "../entities/people/kringle-market.md",
+          "Saint Nick": "../entities/people/saint-nick.md",
+          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
+          "WBRE": "../entities/organizations/wbre.md",
+          "WYOU": "../entities/organizations/wyou.md"
+        }
+      },
+      "source": "Wbre",
+      "publishedAt": "2026-12-11T23:33:20",
+      "url": "https://www.2822news.com/news/local-news/kris-kringle-market-to-return-to-olyphant/",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)",
+      "animation_delay": 0.5
+    },
+    {
+      "id": "short_6",
+      "title": "Local business loses power",
+      "title_distilled": "Local business loses power.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A downtown Scranton business is dealing with the latest in a series of problems in Center City. The owner says he is operating thanks to a backup generator after misfortune struck Thursday night. Owner, Renato Luongo, says UGI crews were repairing a gas leak to his deli's gas service line [...]",
+      "description_distilled": "",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A downtown Scranton business is dealing with the latest in a series of problems in Center City. The owner says he is operating thanks to a backup generator after misfortune struck Thursday night. Owner, Renato Luongo, says UGI crews were repairing a gas leak to his deli's gas service line [...]",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 A downtown Scranton business is dealing with the latest in a series of problems in Center City.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Center City",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/center-city.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Renato Luongo",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/renato-luongo.md",
             "resolution_method": "new_entity"
           },
           {
@@ -293,7 +567,7 @@
           }
         ],
         "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Jacob Mi</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Center C</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Renato L</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -304,7 +578,8 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Jacob Michael": "../entities/people/jacob-michael.md",
+          "Center City": "../entities/people/center-city.md",
+          "Renato Luongo": "../entities/people/renato-luongo.md",
           "SCRANTON": "../entities/locations/scranton.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
           "WBRE": "../entities/organizations/wbre.md",
@@ -312,160 +587,70 @@
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-10T15:05:05",
-      "url": "https://www.2822news.com/news/crime-courts/arrest-made-after-stolen-car-damages-little-league-field/",
+      "publishedAt": "2026-12-11T23:25:14",
+      "url": "https://www.2822news.com/news/local-news/local-business-loses-power/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-      "animation_delay": 0.30000000000000004
+      "background_gradient": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
+      "animation_delay": 0.6000000000000001
     },
     {
-      "id": "short_4",
-      "title": "Missing veteran name added to memorial wall in Scranton",
-      "title_distilled": "Missing veteran name added to memorial wall in Scranton.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Nearly 60 years after his death in the Vietnam War, a fallen serviceman from Lackawanna County has been recognized on a veterans memorial in his home county. Donald Kemble of Carbondale was 22 years old when his helicopter crashed during his tour of duty in 1967. Kemble's name appears on [...]",
+      "id": "short_7",
+      "title": "Bucks beaten in 2A State Title game, finish the year 15-1",
+      "title_distilled": "Bucks beaten in 2A State Title game, finish the year 15-1.",
+      "description": "MECHANICSBURG, PA(WBRE/WYOU)\u2014 The Dunmore Bucks went toe-to-toe with Bishop Canevin for three quarters on Friday. Three unanswered touchdowns from the Crusaders broke the game open though for Bishop Canevin. The District VII champs added a state crown to its perfect season, defeating Dunmore 41-21 in the Pennsylvania High School Football 2A State Championship Game. The [...]",
       "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Nearly 60 years after his death in the Vietnam War, a fallen serviceman from Lackawanna County has been recognized on a veterans memorial in his home county. Donald Kemble of Carbondale was 22 years old when his helicopter crashed during his tour of duty in 1967. Kemble's name appears on [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Nearly 60 years after his death in the Vietnam War, a fallen serviceman from Lackawanna County has been recognized on a veterans memorial in his home county.",
+      "content": "MECHANICSBURG, PA(WBRE/WYOU)\u2014 The Dunmore Bucks went toe-to-toe with Bishop Canevin for three quarters on Friday. Three unanswered touchdowns from the Crusaders broke the game open though for Bishop Canevin. The District VII champs added a state crown to its perfect season, defeating Dunmore 41-21 in the Pennsylvania High School Football 2A State Championship Game. The [...]",
+      "content_distilled": "MECHANICSBURG, PA\u2014 The Dunmore Bucks went toe-to-toe with Bishop Canevin for three quarters on Friday.",
       "graph": {
         "entities": [
           {
-            "name": "Vietnam War",
+            "name": "State Title",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/vietnam-war.md",
+            "file_path": "../entities/people/state-title.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Donald Kemble",
+            "name": "The Dunmore",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/donald-kemble.md",
+            "file_path": "../entities/people/the-dunmore.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WBRE",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [
-          {
-            "from": "LACKAWANNA COUNTY",
-            "to": "Scranton",
-            "type": "LOCATED_NEAR"
-          },
-          {
-            "from": "WBRE",
-            "to": "Scranton",
-            "type": "OPERATES_IN"
-          },
-          {
-            "from": "WYOU",
-            "to": "Scranton",
-            "type": "OPERATES_IN"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Vietnam </text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Donald K</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"150\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"250\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Vietnam War": "../entities/people/vietnam-war.md",
-          "Donald Kemble": "../entities/people/donald-kemble.md",
-          "Scranton": "../entities/locations/scranton.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-11T01:33:32",
-      "url": "https://www.2822news.com/news/missing-veteran-name-added-to-memorial-wall-in-scranton/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
-      "animation_delay": 0.4
-    },
-    {
-      "id": "short_5",
-      "title": "Sen. Marty Flynn to introduce recreational weed legislation",
-      "title_distilled": "Sen.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Pennsylvania State Senator Marty Flynn is proposing legalizing recreational marijuana and capturing revenue he says the state is missing out on. \"Since I've been elected,\" 22nd District Senator Marty Flynn described, \"'When are we going to legalize marijuana?'\" Flynn said people have been asking that question for years. Now, he [...]",
-      "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Pennsylvania State Senator Marty Flynn is proposing legalizing recreational marijuana and capturing revenue he says the state is missing out on. \"Since I've been elected,\" 22nd District Senator Marty Flynn described, \"'When are we going to legalize marijuana?'\" Flynn said people have been asking that question for years. Now, he [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Pennsylvania State Senator Marty Flynn is proposing legalizing recreational marijuana and capturing revenue he says the state is missing out on.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Since I",
-            "type": "WORK",
-            "confidence": 0.5,
-            "file_path": "../entities/works/movies/since-i.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Marty Flynn",
+            "name": "Bishop Canevin",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/marty-flynn.md",
+            "file_path": "../entities/people/bishop-canevin.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Pennsylvania State",
+            "name": "The District",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/pennsylvania-state.md",
+            "file_path": "../entities/people/the-district.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Senator Marty",
+            "name": "Pennsylvania High",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/senator-marty.md",
+            "file_path": "../entities/people/pennsylvania-high.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "District Senator",
+            "name": "School Football",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/district-senator.md",
+            "file_path": "../entities/people/school-football.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "SCRANTON",
-            "type": "LOCATION",
+            "name": "State Championship",
+            "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
+            "file_path": "../entities/people/state-championship.md",
             "resolution_method": "new_entity"
           },
           {
@@ -476,10 +661,10 @@
             "resolution_method": "new_entity"
           },
           {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
+            "name": "Pennsylvania High School",
+            "type": "ORGANIZATION",
             "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
+            "file_path": "../entities/organizations/pennsylvania-high-school.md",
             "resolution_method": "new_entity"
           },
           {
@@ -488,41 +673,29 @@
             "confidence": 0.5,
             "file_path": "../entities/organizations/wbre.md",
             "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
           }
         ],
         "relationships": [
           {
-            "from": "Since I",
-            "to": "Marty Flynn",
-            "type": "ELECTED",
-            "verb": "elected"
+            "from": "State Title",
+            "to": "Bishop Canevin",
+            "type": "WENT",
+            "verb": "went"
           },
           {
-            "from": "Since I",
-            "to": "Senator Marty",
-            "type": "ELECTED",
-            "verb": "elected"
+            "from": "The Dunmore",
+            "to": "Bishop Canevin",
+            "type": "WENT",
+            "verb": "went"
           },
           {
-            "from": "Since I",
-            "to": "District Senator",
-            "type": "ELECTED",
-            "verb": "elected"
-          },
-          {
-            "from": "District Senator",
-            "to": "Marty Flynn",
-            "type": "HAS_TITLE"
+            "from": "WBRE",
+            "to": "Bishop Canevin",
+            "type": "WENT",
+            "verb": "went"
           }
         ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#9C27B0\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Since I</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">WORK</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Marty Fl</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Senator </text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">District</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ELECTED</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ELECTED</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ELECTED</text><line x1=\"150\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HAS_TITLE</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">State Ti</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Dunm</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Bishop C</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Dist</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">School F</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">WENT</text><line x1=\"150\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">WENT</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -533,36 +706,50 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Since I": "../entities/works/movies/since-i.md",
-          "Marty Flynn": "../entities/people/marty-flynn.md",
-          "Pennsylvania State": "../entities/people/pennsylvania-state.md",
-          "Senator Marty": "../entities/people/senator-marty.md",
-          "District Senator": "../entities/people/district-senator.md",
-          "SCRANTON": "../entities/locations/scranton.md",
+          "State Title": "../entities/people/state-title.md",
+          "The Dunmore": "../entities/people/the-dunmore.md",
+          "Bishop Canevin": "../entities/people/bishop-canevin.md",
+          "The District": "../entities/people/the-district.md",
+          "Pennsylvania High": "../entities/people/pennsylvania-high.md",
+          "School Football": "../entities/people/school-football.md",
+          "State Championship": "../entities/people/state-championship.md",
           "Pennsylvania": "../entities/locations/pennsylvania.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
+          "Pennsylvania High School": "../entities/organizations/pennsylvania-high-school.md",
+          "WBRE": "../entities/organizations/wbre.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-10T23:04:46",
-      "url": "https://www.2822news.com/news/local-news/sen-marty-flynn-to-introduce-recreational-weed-legislation/",
+      "publishedAt": "2026-12-11T21:13:10",
+      "url": "https://www.2822news.com/news/bucks-beaten-in-2a-state-title-game-finish-the-year-15-1/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)",
-      "animation_delay": 0.5
+      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
+      "animation_delay": 0.7000000000000001
     },
     {
-      "id": "short_6",
-      "title": "Volunteers needed to help out for holidays",
-      "title_distilled": "Volunteers needed to help out for holidays.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local organization is looking for some help before the holidays to give back to those in need in the community. Each year, Friends of the Poor &#38; Catherine McAuley Center host many giveaways, especially around holidays like Thanksgiving and Christmas. Preparations are in full force for two major upcoming [...]",
+      "id": "short_8",
+      "title": "Three women charged for child abuse allegations",
+      "title_distilled": "Three women charged for child abuse allegations.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Three women are being charged with separate child abuse allegations in Scranton. The Scranton Police Department's Special Victims Unit arrested the following three women following separate investigations involving child safety and welfare: All three women face the charges of endangering the welfare of childern.",
       "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local organization is looking for some help before the holidays to give back to those in need in the community. Each year, Friends of the Poor &#38; Catherine McAuley Center host many giveaways, especially around holidays like Thanksgiving and Christmas. Preparations are in full force for two major upcoming [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 A local organization is looking for some help before the holidays to give back to those in need in the community.",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Three women are being charged with separate child abuse allegations in Scranton. The Scranton Police Department's Special Victims Unit arrested the following three women following separate investigations involving child safety and welfare: All three women face the charges of endangering the welfare of childern.",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Three women are being charged with separate child abuse allegations in Scranton.",
       "graph": {
         "entities": [
+          {
+            "name": "The Scranton",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/the-scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Special Victims",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/special-victims.md",
+            "resolution_method": "new_entity"
+          },
           {
             "name": "SCRANTON",
             "type": "LOCATION",
@@ -578,75 +765,10 @@
             "resolution_method": "new_entity"
           },
           {
-            "name": "WBRE",
+            "name": "The Scranton Police Department",
             "type": "ORGANIZATION",
             "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "SCRANTON": "../entities/locations/scranton.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-10T19:16:06",
-      "url": "https://www.2822news.com/news/local-news/volunteers-needed-to-help-out-for-holidays/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
-      "animation_delay": 0.6000000000000001
-    },
-    {
-      "id": "short_7",
-      "title": "Wawa set to open first store in the City of Scranton",
-      "title_distilled": "Wawa set to open first store in the City of Scranton.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 People in Lackawanna County will soon have a Wawa in their neck of the woods. Wawa announced that a Scranton store will open on Dec. 17. It will be the first Wawa in Lackawanna County. Crews were getting everything ready for the new store on Route 307 and Meadow Avenue [...]",
-      "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 People in Lackawanna County will soon have a Wawa in their neck of the woods. Wawa announced that a Scranton store will open on Dec. 17. It will be the first Wawa in Lackawanna County. Crews were getting everything ready for the new store on Route 307 and Meadow Avenue [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 People in Lackawanna County will soon have a Wawa in their neck of the woods.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Meadow Avenue",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/meadow-avenue.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
+            "file_path": "../entities/organizations/the-scranton-police-department.md",
             "resolution_method": "new_entity"
           },
           {
@@ -666,22 +788,25 @@
         ],
         "relationships": [
           {
-            "from": "LACKAWANNA COUNTY",
-            "to": "Scranton",
-            "type": "LOCATED_NEAR"
+            "from": "SCRANTON",
+            "to": "LACKAWANNA COUNTY",
+            "type": "CHARGED",
+            "verb": "charged"
           },
           {
-            "from": "WBRE",
-            "to": "Scranton",
-            "type": "OPERATES_IN"
+            "from": "SCRANTON",
+            "to": "WBRE",
+            "type": "CHARGED",
+            "verb": "charged"
           },
           {
-            "from": "WYOU",
-            "to": "Scranton",
-            "type": "OPERATES_IN"
+            "from": "SCRANTON",
+            "to": "WYOU",
+            "type": "CHARGED",
+            "verb": "charged"
           }
         ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Meadow A</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"250\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"50\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text><line x1=\"150\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Scra</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Special </text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Scra</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"250\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">CHARGED</text><line x1=\"250\" y1=\"50\" x2=\"250\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"250\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">CHARGED</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -692,20 +817,22 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Meadow Avenue": "../entities/people/meadow-avenue.md",
-          "Scranton": "../entities/locations/scranton.md",
+          "The Scranton": "../entities/people/the-scranton.md",
+          "Special Victims": "../entities/people/special-victims.md",
+          "SCRANTON": "../entities/locations/scranton.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
+          "The Scranton Police Department": "../entities/organizations/the-scranton-police-department.md",
           "WBRE": "../entities/organizations/wbre.md",
           "WYOU": "../entities/organizations/wyou.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-10T16:15:18",
-      "url": "https://www.2822news.com/news/local-news/wawa-set-to-open-first-store-in-the-city-of-scranton/",
+      "publishedAt": "2026-12-11T14:27:07",
+      "url": "https://www.2822news.com/news/crime-courts/three-woman-charged-for-alleged-child-abuse-allegations/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
-      "animation_delay": 0.7000000000000001
+      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
+      "animation_delay": 0.8
     }
   ]
 }
