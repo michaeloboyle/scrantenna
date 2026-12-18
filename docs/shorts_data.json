@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T11:04:29.004884",
-  "source_file": "../data/daily/scranton_news_2026-12-17.json",
-  "total_shorts": 9,
-  "total_duration": 72,
+  "generated_at": "2026-12-18T11:05:12.881859",
+  "source_file": "../data/daily/scranton_news_2026-12-18.json",
+  "total_shorts": 15,
+  "total_duration": 120,
   "has_svo": false,
   "shorts": [
     {
@@ -457,31 +457,52 @@
     },
     {
       "id": "short_5",
-      "title": "'It's beautiful,' Locals and businesses welcome wintry weather in northeastern Pennsylvania",
-      "title_distilled": "'It's beautiful,' Locals and businesses welcome wintry weather in northeastern Pennsylvania.",
-      "description": "While some are prepared for more winter weather over the next few months, Wednesday's snowfall may have been a wake-up call for others.",
+      "title": "Dune: Part Three and Avengers: Doomsday draws crowds at movie theater in Lackawanna County",
+      "title_distilled": "Dune: Part Three and Avengers: Doomsday draws crowds at movie theater in Lackawanna County.",
+      "description": "Newswatch 16's Mackenzie Aucker takes us to a cinema in Lackawanna County where nearly everyone there had tickets to see either Dune Part Three or Avengers: Doomsday",
       "description_distilled": "",
-      "content": "While some are prepared for more winter weather over the next few months, Wednesday's snowfall may have been a wake-up call for others.",
-      "content_distilled": "While some are prepared for more winter weather over the next few months, Wednesday's snowfall may have been a wake-up call for others.",
+      "content": "Newswatch 16's Mackenzie Aucker takes us to a cinema in Lackawanna County where nearly everyone there had tickets to see either Dune Part Three or Avengers: Doomsday",
+      "content_distilled": "Newswatch 16's Mackenzie Aucker takes us to a cinema in Lackawanna County where nearly everyone there had tickets to see either Dune Part Three or Avengers: Doomsday.",
       "graph": {
         "entities": [
           {
-            "name": "Pennsylvania While",
+            "name": "Part Three",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/pennsylvania-while.md",
+            "file_path": "../entities/people/part-three.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Pennsylvania",
+            "name": "Mackenzie Aucker",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/mackenzie-aucker.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Dune Part",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/dune-part.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Lackawanna County",
             "type": "LOCATION",
             "confidence": 0.5,
-            "file_path": "../entities/locations/pennsylvania.md",
+            "file_path": "../entities/locations/lackawanna-county.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "movie theater",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/movie-theater.md",
             "resolution_method": "new_entity"
           }
         ],
         "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Part Thr</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Mackenzi</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Dune Par</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Lackawan</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">movie th</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -492,13 +513,16 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Pennsylvania While": "../entities/people/pennsylvania-while.md",
-          "Pennsylvania": "../entities/locations/pennsylvania.md"
+          "Part Three": "../entities/people/part-three.md",
+          "Mackenzie Aucker": "../entities/people/mackenzie-aucker.md",
+          "Dune Part": "../entities/people/dune-part.md",
+          "Lackawanna County": "../entities/locations/lackawanna-county.md",
+          "movie theater": "../entities/locations/movie-theater.md"
         }
       },
       "source": "Wnep",
-      "publishedAt": "2026-12-16T23:52:36",
-      "url": "https://www.wnep.com/article/weather/its-beautiful-locals-and-businesses-welcome-wintry-weather-across-northeastern-pennsylvania-snowfall/523-561ff842-d527-4c4f-9bca-14e41c79a093",
+      "publishedAt": "2026-12-18T04:46:30",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/dune-part-three-avengers-doomsday-draws-crowds-movie-theater-scranton-lackawanna-county/523-e7f0a001-52c5-4424-896f-adc2bc9fefac",
       "urlToImage": "",
       "duration": 10000,
       "background_gradient": "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)",
@@ -506,28 +530,517 @@
     },
     {
       "id": "short_6",
-      "title": "Holiday campaign gives local businesses a boost",
-      "title_distilled": "Holiday campaign gives local businesses a boost.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local nonprofit is helping give small businesses in the Electric City a boost this holiday season. A yearly campaign that highlights the importance of shopping local is helping those businesses reach more customers. Tom Borthwick, one of Electric City Ciderworks' owners, is among many small business owners in downtown [...]",
+      "title": "Christmas party honors Captain Jason Minicozzi in Scranton",
+      "title_distilled": "Christmas party honors Captain Jason Minicozzi in Scranton.",
+      "description": "Minicozzi was a member of the UNICO Scranton chapter of the Boys & Girls Club.",
       "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local nonprofit is helping give small businesses in the Electric City a boost this holiday season. A yearly campaign that highlights the importance of shopping local is helping those businesses reach more customers. Tom Borthwick, one of Electric City Ciderworks' owners, is among many small business owners in downtown [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 A local nonprofit is helping give small businesses in the Electric City a boost this holiday season.",
+      "content": "Minicozzi was a member of the UNICO Scranton chapter of the Boys & Girls Club.",
+      "content_distilled": "Minicozzi was a member of the UNICO Scranton chapter of the Boys & Girls Club.",
       "graph": {
         "entities": [
           {
-            "name": "Electric City",
+            "name": "Captain Jason",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/electric-city.md",
+            "file_path": "../entities/people/captain-jason.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Tom Borthwick",
+            "name": "Scranton Minicozzi",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/tom-borthwick.md",
+            "file_path": "../entities/people/scranton-minicozzi.md",
             "resolution_method": "new_entity"
           },
+          {
+            "name": "Girls Club",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/girls-club.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "Captain Jason",
+            "to": "Scranton",
+            "type": "LOCATED_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Captain </text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Girls Cl</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Captain Jason": "../entities/people/captain-jason.md",
+          "Scranton Minicozzi": "../entities/people/scranton-minicozzi.md",
+          "Girls Club": "../entities/people/girls-club.md",
+          "Scranton": "../entities/locations/scranton.md"
+        }
+      },
+      "source": "Wnep",
+      "publishedAt": "2026-12-18T04:38:14",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/christmas-party-honors-captain-jason-minicozzi-scranton-lackawanna-county/523-c36bccdb-50b3-42f5-9355-c7e108ecb8d8",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
+      "animation_delay": 0.6000000000000001
+    },
+    {
+      "id": "short_7",
+      "title": "Scranton High School celebrates 25 years as community cornerstone",
+      "title_distilled": "Scranton High School celebrates 25 years as community cornerstone.",
+      "description": "A celebration at Scranton High School marking 25 years of education in the building along Mike Munchak Way.",
+      "description_distilled": "",
+      "content": "A celebration at Scranton High School marking 25 years of education in the building along Mike Munchak Way.",
+      "content_distilled": "celebration at Scranton High School marking 25 years of education in the building along Mike Munchak Way.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Scranton High",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/scranton-high.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Mike Munchak",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/mike-munchak.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton High School",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/scranton-high-school.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "Scranton High School",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Mike Mun</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Scranton High": "../entities/people/scranton-high.md",
+          "Mike Munchak": "../entities/people/mike-munchak.md",
+          "Scranton": "../entities/locations/scranton.md",
+          "Scranton High School": "../entities/organizations/scranton-high-school.md"
+        }
+      },
+      "source": "Wnep",
+      "publishedAt": "2026-12-18T00:46:40",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/scranton-high-school-celebrates-25-years-as-community-cornerstone-education/523-9031895c-fb3a-45e9-a327-8e444ae7ce33",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
+      "animation_delay": 0.7000000000000001
+    },
+    {
+      "id": "short_8",
+      "title": "Salvation Army holds food distribution in Scranton",
+      "title_distilled": "Salvation Army holds food distribution in Scranton.",
+      "description": "The Salvation Army spent Thursday handing out food to make sure families have a full spread on the table this Christmas.",
+      "description_distilled": "",
+      "content": "The Salvation Army spent Thursday handing out food to make sure families have a full spread on the table this Christmas.",
+      "content_distilled": "Salvation Army spent Thursday handing out food to make sure families have a full spread on the table this Christmas.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Salvation Army",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/salvation-army.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "Salvation Army",
+            "to": "Scranton",
+            "type": "LOCATED_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Salvatio</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Salvation Army": "../entities/people/salvation-army.md",
+          "Scranton": "../entities/locations/scranton.md"
+        }
+      },
+      "source": "Wnep",
+      "publishedAt": "2026-12-18T00:40:18",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/salvation-army-holds-food-distribution-in-scranton-lackawanna-county/523-1a8a741b-1494-4566-984c-d2d45d94f81c",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
+      "animation_delay": 0.8
+    },
+    {
+      "id": "short_9",
+      "title": "Wawa makes its mark in Scranton with t-shirts, free coffee and a grand opening celebration!",
+      "title_distilled": "Wawa makes its mark in Scranton with t-shirts, free coffee and a grand opening celebration!.",
+      "description": "Wawa is opening its new Scranton store with free coffee, giveaways, and a special hoagie-building competition featuring area first responders.",
+      "description_distilled": "",
+      "content": "Wawa is opening its new Scranton store with free coffee, giveaways, and a special hoagie-building competition featuring area first responders.",
+      "content_distilled": "Wawa is opening its new Scranton store with free coffee, giveaways, and a special hoagie-building competition featuring area first responders.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "grand opening celebration",
+            "type": "EVENT",
+            "confidence": 0.5,
+            "file_path": "../entities/events/grand-opening-celebration.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#AB47BC\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">grand op</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">EVENT</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Scranton": "../entities/locations/scranton.md",
+          "grand opening celebration": "../entities/events/grand-opening-celebration.md"
+        }
+      },
+      "source": "Wnep",
+      "publishedAt": "2026-12-17T15:19:26",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/wawa-makes-mark-scranton-hoagies-free-coffee-grand-opening-celebration-nikki-krize/523-70a432e4-946a-4cef-a420-3de3d9609111",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)",
+      "animation_delay": 0.9
+    },
+    {
+      "id": "short_10",
+      "title": "Local colleges address critical teacher shortage",
+      "title_distilled": "Local colleges address critical teacher shortage.",
+      "description": "NANTICOKE, LUZERNE COUNTY (WBRE/WYOU) \u2014 Luzerne County Community College, East Stroudsburg University and the Scranton Area School District have formed a partnership called \u201cTeach in NEPA\u201d to address Pennsylvania's critical teacher shortage. The initiative establishes an affordable pathway for college students to complete their education credentials locally. Under the collaborative framework, students will earn an [...]",
+      "description_distilled": "",
+      "content": "NANTICOKE, LUZERNE COUNTY (WBRE/WYOU) \u2014 Luzerne County Community College, East Stroudsburg University and the Scranton Area School District have formed a partnership called \u201cTeach in NEPA\u201d to address Pennsylvania's critical teacher shortage. The initiative establishes an affordable pathway for college students to complete their education credentials locally. Under the collaborative framework, students will earn an [...]",
+      "content_distilled": "NANTICOKE, LUZERNE COUNTY  \u2014 Luzerne County Community College, East Stroudsburg University and the Scranton Area School District have formed a partnership called \u201cTeach in NEPA\u201d to address Pennsylvania's critical teacher shortage.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Community College",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/community-college.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "East Stroudsburg",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/east-stroudsburg.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton Area",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/scranton-area.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "School District",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/school-district.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Pennsylvania",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/pennsylvania.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Luzerne County Community College",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/luzerne-county-community-college.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "East Stroudsburg University",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/east-stroudsburg-university.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton Area School",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/scranton-area-school.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WBRE",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wbre.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "Pennsylvania",
+            "to": "Scranton",
+            "type": "LOCATED_NEAR"
+          },
+          {
+            "from": "Luzerne County Community College",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "East Stroudsburg University",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "Scranton Area School",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "WBRE",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Communit</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">East Str</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">School D</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"250\" y1=\"110\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"110\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Community College": "../entities/people/community-college.md",
+          "East Stroudsburg": "../entities/people/east-stroudsburg.md",
+          "Scranton Area": "../entities/people/scranton-area.md",
+          "School District": "../entities/people/school-district.md",
+          "Scranton": "../entities/locations/scranton.md",
+          "Pennsylvania": "../entities/locations/pennsylvania.md",
+          "Luzerne County Community College": "../entities/organizations/luzerne-county-community-college.md",
+          "East Stroudsburg University": "../entities/organizations/east-stroudsburg-university.md",
+          "Scranton Area School": "../entities/organizations/scranton-area-school.md",
+          "WBRE": "../entities/organizations/wbre.md"
+        }
+      },
+      "source": "Wbre",
+      "publishedAt": "2026-12-18T04:12:21",
+      "url": "https://www.2822news.com/news/local-colleges-address-critical-teacher-shortage/",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "animation_delay": 1.0
+    },
+    {
+      "id": "short_11",
+      "title": "Scranton High School marks a milestone",
+      "title_distilled": "Scranton High School marks a milestone.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local high school marked a milestone on Thursday, 25 years since it opened its doors in 2001. Current and former school board members as well as teachers and students at Scranton High School were honored at the celebration. The school opened to fill the void after Scranton Central and [...]",
+      "description_distilled": "",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local high school marked a milestone on Thursday, 25 years since it opened its doors in 2001. Current and former school board members as well as teachers and students at Scranton High School were honored at the celebration. The school opened to fill the void after Scranton Central and [...]",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 A local high school marked a milestone on Thursday, 25 years since it opened its doors in 2001.",
+      "graph": {
+        "entities": [
+          {
+            "name": "Scranton High",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/scranton-high.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton Central",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/scranton-central.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "LACKAWANNA COUNTY",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/lackawanna-county.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton High School",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/scranton-high-school.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WBRE",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wbre.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "WYOU",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/wyou.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Current and former school board members as well as teachers and students at Scranton High School were honored at the celebration",
+            "type": "EVENT",
+            "confidence": 0.5,
+            "file_path": "../entities/events/current-and-former-school-board-members-as-well-as-teachers-and-students-at-scranton-high-school-were-honored-at-the-celebration.md",
+            "resolution_method": "new_entity"
+          }
+        ],
+        "relationships": [
+          {
+            "from": "LACKAWANNA COUNTY",
+            "to": "Scranton",
+            "type": "LOCATED_NEAR"
+          },
+          {
+            "from": "Scranton High School",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "WBRE",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "WYOU",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"150\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"250\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
+        "method": "rule_based_with_obsidian",
+        "confidence": 0.5,
+        "vault_statistics": {
+          "total_entities": 0,
+          "by_type": {},
+          "high_confidence": 0,
+          "low_confidence": 0,
+          "total_relationships": 0
+        },
+        "entity_files": {
+          "Scranton High": "../entities/people/scranton-high.md",
+          "Scranton Central": "../entities/people/scranton-central.md",
+          "Scranton": "../entities/locations/scranton.md",
+          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
+          "Scranton High School": "../entities/organizations/scranton-high-school.md",
+          "WBRE": "../entities/organizations/wbre.md",
+          "WYOU": "../entities/organizations/wyou.md",
+          "Current and former school board members as well as teachers and students at Scranton High School were honored at the celebration": "../entities/events/current-and-former-school-board-members-as-well-as-teachers-and-students-at-scranton-high-school-were-honored-at-the-celebration.md"
+        }
+      },
+      "source": "Wbre",
+      "publishedAt": "2026-12-18T00:02:41",
+      "url": "https://www.2822news.com/news/local-news/scranton-high-school-marks-a-milestone/",
+      "urlToImage": "",
+      "duration": 10000,
+      "background_gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+      "animation_delay": 1.0
+    },
+    {
+      "id": "short_12",
+      "title": "Christmas giveaway helps feed local families",
+      "title_distilled": "Christmas giveaway helps feed local families.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 An annual holiday giveaway is helping hundreds of local families put food on the table this Christmas. The tradition has been lending a helping hand for more than 100 years, and it's something volunteers continue to show up for. \"I'm blown away every time, honestly. It's amazing to see how [...]",
+      "description_distilled": "",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 An annual holiday giveaway is helping hundreds of local families put food on the table this Christmas. The tradition has been lending a helping hand for more than 100 years, and it's something volunteers continue to show up for. \"I'm blown away every time, honestly. It's amazing to see how [...]",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 An annual holiday giveaway is helping hundreds of local families put food on the table this Christmas.",
+      "graph": {
+        "entities": [
           {
             "name": "SCRANTON",
             "type": "LOCATION",
@@ -558,7 +1071,7 @@
           }
         ],
         "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Electric</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Tom Bort</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -569,8 +1082,6 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Electric City": "../entities/people/electric-city.md",
-          "Tom Borthwick": "../entities/people/tom-borthwick.md",
           "SCRANTON": "../entities/locations/scranton.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
           "WBRE": "../entities/organizations/wbre.md",
@@ -578,56 +1089,28 @@
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-16T22:54:50",
-      "url": "https://www.2822news.com/news/local-news/holiday-campaign-gives-local-businesses-a-boost/",
+      "publishedAt": "2026-12-17T23:30:13",
+      "url": "https://www.2822news.com/news/local-news/christmas-giveaway-helps-feed-local-families/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
-      "animation_delay": 0.6000000000000001
+      "background_gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+      "animation_delay": 1.0
     },
     {
-      "id": "short_7",
-      "title": "Weis Markets helps food bank fight hunger",
-      "title_distilled": "Weis Markets helps food bank fight hunger.",
-      "description": "SOUTH ABINGTON TOWNSHIP, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Weis Markets presented a $30,000 donation Wednesday to the Weinberg Northeast Regional Food Bank as part of the grocer's Fight Hunger program. The check presentation was held at the food bank facility in South Abington Township in Lackawanna County, where the funds were accepted by the organization's chief [...]",
+      "id": "short_13",
+      "title": "Expert gives insight for safe teen driving in winter",
+      "title_distilled": "Expert gives insight for safe teen driving in winter.",
+      "description": "DUNMORE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 If you're a parent with teen drivers, you may want to listen up. For some young drivers, this could be their first time navigating snow and ice behind the wheel. In this installment of Paola's Parenting Playbook, we spoke with a professional driver who shares some important advice to help [...]",
       "description_distilled": "",
-      "content": "SOUTH ABINGTON TOWNSHIP, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Weis Markets presented a $30,000 donation Wednesday to the Weinberg Northeast Regional Food Bank as part of the grocer's Fight Hunger program. The check presentation was held at the food bank facility in South Abington Township in Lackawanna County, where the funds were accepted by the organization's chief [...]",
-      "content_distilled": "SOUTH ABINGTON TOWNSHIP, LACKAWANNA COUNTY  \u2014 Weis Markets presented a $30,000 donation Wednesday to the Weinberg Northeast Regional Food Bank as part of the grocer's Fight Hunger program.",
+      "content": "DUNMORE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 If you're a parent with teen drivers, you may want to listen up. For some young drivers, this could be their first time navigating snow and ice behind the wheel. In this installment of Paola's Parenting Playbook, we spoke with a professional driver who shares some important advice to help [...]",
+      "content_distilled": "DUNMORE, LACKAWANNA COUNTY  \u2014 If you're a parent with teen drivers, you may want to listen up.",
       "graph": {
         "entities": [
           {
-            "name": "Weis Markets",
+            "name": "Parenting Playbook",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/weis-markets.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Weinberg Northeast",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/weinberg-northeast.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Regional Food",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/regional-food.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Fight Hunger",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/fight-hunger.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "South Abington",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/south-abington.md",
+            "file_path": "../entities/people/parenting-playbook.md",
             "resolution_method": "new_entity"
           },
           {
@@ -652,51 +1135,8 @@
             "resolution_method": "new_entity"
           }
         ],
-        "relationships": [
-          {
-            "from": "Weis Markets",
-            "to": "Weinberg Northeast",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Weis Markets",
-            "to": "Regional Food",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Weis Markets",
-            "to": "Fight Hunger",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Weis Markets",
-            "to": "South Abington",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Weis Markets",
-            "to": "LACKAWANNA COUNTY",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Weis Markets",
-            "to": "WBRE",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Weis Markets",
-            "to": "WYOU",
-            "type": "HELPS",
-            "verb": "helps"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Weis Mar</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Weinberg</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Regional</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Fight Hu</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">South Ab</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text></svg>",
+        "relationships": [],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Parentin</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -707,74 +1147,63 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Weis Markets": "../entities/people/weis-markets.md",
-          "Weinberg Northeast": "../entities/people/weinberg-northeast.md",
-          "Regional Food": "../entities/people/regional-food.md",
-          "Fight Hunger": "../entities/people/fight-hunger.md",
-          "South Abington": "../entities/people/south-abington.md",
+          "Parenting Playbook": "../entities/people/parenting-playbook.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
           "WBRE": "../entities/organizations/wbre.md",
           "WYOU": "../entities/organizations/wyou.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-16T22:41:15",
-      "url": "https://www.2822news.com/news/local-news/weis-markets-helps-food-bank-fight-hunger/",
+      "publishedAt": "2026-12-17T22:03:49",
+      "url": "https://www.2822news.com/parenting-playbook/expert-gives-insight-for-safe-teen-driving-in-winter/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
-      "animation_delay": 0.7000000000000001
+      "background_gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
+      "animation_delay": 1.0
     },
     {
-      "id": "short_8",
-      "title": "Vehicles damged in 'keying' spree at Viewmont Mall, police say",
-      "title_distilled": "Vehicles damged in 'keying' spree at Viewmont Mall, police say.",
-      "description": "DICKSON CITY, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Police are investigating after they say multiple vehicles were damaged in a keying spree on Saturday at the Viewmont Mall. The Dickson City Police Department are making the public aware of several incidents of criminal mischief in the Viewmont Mall parking lot where multiple vehicles were intentionally damaged by [...]",
+      "id": "short_14",
+      "title": "Code Blue declared for weekend in Lackawanna County",
+      "title_distilled": "Code Blue declared for weekend in Lackawanna County.",
+      "description": "LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Lackawanna County and the City of Scranton issued a Code Blue Frigid Weather Alert for Friday night into Sunday morning because of forecasted cold temperatures. The Code Blue was issued for forecasted wind chills down to 16 degrees and temperatures below freezing. The following locations will serve as shelters during the [...]",
       "description_distilled": "",
-      "content": "DICKSON CITY, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Police are investigating after they say multiple vehicles were damaged in a keying spree on Saturday at the Viewmont Mall. The Dickson City Police Department are making the public aware of several incidents of criminal mischief in the Viewmont Mall parking lot where multiple vehicles were intentionally damaged by [...]",
-      "content_distilled": "DICKSON CITY, LACKAWANNA COUNTY  \u2014 Police are investigating after they say multiple vehicles were damaged in a keying spree on Saturday at the Viewmont Mall.",
+      "content": "LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Lackawanna County and the City of Scranton issued a Code Blue Frigid Weather Alert for Friday night into Sunday morning because of forecasted cold temperatures. The Code Blue was issued for forecasted wind chills down to 16 degrees and temperatures below freezing. The following locations will serve as shelters during the [...]",
+      "content_distilled": "LACKAWANNA COUNTY  \u2014 Lackawanna County and the City of Scranton issued a Code Blue Frigid Weather Alert for Friday night into Sunday morning because of forecasted cold temperatures.",
       "graph": {
         "entities": [
           {
-            "name": "keying",
-            "type": "WORK",
-            "confidence": 0.5,
-            "file_path": "../entities/works/movies/keying.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Viewmont Mall",
+            "name": "Code Blue",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/viewmont-mall.md",
+            "file_path": "../entities/people/code-blue.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "The Dickson",
+            "name": "Frigid Weather",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/the-dickson.md",
+            "file_path": "../entities/people/frigid-weather.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "City Police",
+            "name": "The Code",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/city-police.md",
+            "file_path": "../entities/people/the-code.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "LACKAWANNA COUNTY",
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Lackawanna County",
             "type": "LOCATION",
             "confidence": 0.5,
             "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "The Dickson City Police Department",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/the-dickson-city-police-department.md",
             "resolution_method": "new_entity"
           },
           {
@@ -790,16 +1219,64 @@
             "confidence": 0.5,
             "file_path": "../entities/organizations/wyou.md",
             "resolution_method": "new_entity"
+          },
+          {
+            "name": "Code Blue Frigid Weather Alert",
+            "type": "EVENT",
+            "confidence": 0.5,
+            "file_path": "../entities/events/code-blue-frigid-weather-alert.md",
+            "resolution_method": "new_entity"
           }
         ],
         "relationships": [
           {
-            "from": "The Dickson",
-            "to": "Viewmont Mall",
+            "from": "Code Blue",
+            "to": "Frigid Weather",
+            "type": "DECLARED",
+            "verb": "declared"
+          },
+          {
+            "from": "Code Blue",
+            "to": "Scranton",
+            "type": "DECLARED",
+            "verb": "declared"
+          },
+          {
+            "from": "Code Blue",
+            "to": "Lackawanna County",
+            "type": "DECLARED",
+            "verb": "declared"
+          },
+          {
+            "from": "Code Blue",
+            "to": "WBRE",
+            "type": "DECLARED",
+            "verb": "declared"
+          },
+          {
+            "from": "Code Blue",
+            "to": "WYOU",
+            "type": "DECLARED",
+            "verb": "declared"
+          },
+          {
+            "from": "Code Blue",
+            "to": "Code Blue Frigid Weather Alert",
+            "type": "DECLARED",
+            "verb": "declared"
+          },
+          {
+            "from": "Code Blue",
+            "to": "Scranton",
+            "type": "RELATES_TO"
+          },
+          {
+            "from": "Lackawanna County",
+            "to": "Scranton",
             "type": "MEMBER_OF"
           }
         ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#9C27B0\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">keying</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">WORK</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Viewmont</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Dick</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">City Pol</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Dick</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"250\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">MEMBER_OF</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Code Blu</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Frigid W</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Code</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Lackawan</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">DECLARED</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">DECLARED</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">DECLARED</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">DECLARED</text><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">RELATES_TO</text><line x1=\"150\" y1=\"110\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"110\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">MEMBER_OF</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -810,23 +1287,23 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "keying": "../entities/works/movies/keying.md",
-          "Viewmont Mall": "../entities/people/viewmont-mall.md",
-          "The Dickson": "../entities/people/the-dickson.md",
-          "City Police": "../entities/people/city-police.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "The Dickson City Police Department": "../entities/organizations/the-dickson-city-police-department.md",
+          "Code Blue": "../entities/people/code-blue.md",
+          "Frigid Weather": "../entities/people/frigid-weather.md",
+          "The Code": "../entities/people/the-code.md",
+          "Scranton": "../entities/locations/scranton.md",
+          "Lackawanna County": "../entities/locations/lackawanna-county.md",
           "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
+          "WYOU": "../entities/organizations/wyou.md",
+          "Code Blue Frigid Weather Alert": "../entities/events/code-blue-frigid-weather-alert.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-16T21:45:16",
-      "url": "https://www.2822news.com/news/local-news/vehicles-damged-in-keying-spree-at-viewmont-mall-police-say/",
+      "publishedAt": "2026-12-17T21:34:56",
+      "url": "https://www.2822news.com/news/code-blue-declared-for-weekend-in-lackawanna-county/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
-      "animation_delay": 0.8
+      "background_gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
+      "animation_delay": 1.0
     }
   ]
 }
