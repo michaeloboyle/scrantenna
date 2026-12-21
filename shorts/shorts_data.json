@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T11:03:19.533230",
-  "source_file": "../data/daily/scranton_news_2026-12-20.json",
-  "total_shorts": 12,
-  "total_duration": 96,
+  "generated_at": "2026-12-21T11:04:14.349901",
+  "source_file": "../data/daily/scranton_news_2026-12-21.json",
+  "total_shorts": 6,
+  "total_duration": 48,
   "has_svo": false,
   "shorts": [
     {
@@ -457,58 +457,51 @@
     },
     {
       "id": "short_5",
-      "title": "Free Hot Chocolate Day & pictures with Santa in Scranton",
-      "title_distilled": "Free Hot Chocolate Day & pictures with Santa in Scranton.",
-      "description": "The homes along Prospect Avenue offered holiday pictures with Santa",
+      "title": "Saint Ubaldo Society and Lackawanna Energy Center join forces to donate toys to children in Jessup",
+      "title_distilled": "Saint Ubaldo Society and Lackawanna Energy Center join forces to donate toys to children in Jessup.",
+      "description": "Both organizations joined forces at the Saint Ubaldo Society's annual breakfast with Santa, helping over 40 children receive toys this holiday season.",
       "description_distilled": "",
-      "content": "The homes along Prospect Avenue offered holiday pictures with Santa",
-      "content_distilled": "homes along Prospect Avenue offered holiday pictures with Santa.",
+      "content": "Both organizations joined forces at the Saint Ubaldo Society's annual breakfast with Santa, helping over 40 children receive toys this holiday season.",
+      "content_distilled": "Both organizations joined forces at the Saint Ubaldo Society's annual breakfast with Santa, helping over 40 children receive toys this holiday season.",
       "graph": {
         "entities": [
           {
-            "name": "Free Hot Chocolate",
+            "name": "Saint Ubaldo",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/free-hot-chocolate.md",
+            "file_path": "../entities/people/saint-ubaldo.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Scranton The",
+            "name": "Lackawanna Energy",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/scranton-the.md",
+            "file_path": "../entities/people/lackawanna-energy.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Prospect Avenue",
+            "name": "Jessup Both",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/prospect-avenue.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "homes along Prospect Avenue",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/homes-along-prospect-avenue.md",
+            "file_path": "../entities/people/jessup-both.md",
             "resolution_method": "new_entity"
           }
         ],
         "relationships": [
           {
-            "from": "homes along Prospect Avenue",
-            "to": "Scranton",
-            "type": "LOCATED_NEAR"
+            "from": "Saint Ubaldo",
+            "to": "Lackawanna Energy",
+            "type": "JOINED",
+            "verb": "joined"
+          },
+          {
+            "from": "Saint Ubaldo",
+            "to": "Jessup Both",
+            "type": "JOINED",
+            "verb": "joined"
           }
         ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Free Hot</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Prospect</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">homes al</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"150\" y1=\"110\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"110\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Saint Ub</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Lackawan</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Jessup B</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">JOINED</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">JOINED</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -519,483 +512,18 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Free Hot Chocolate": "../entities/people/free-hot-chocolate.md",
-          "Scranton The": "../entities/people/scranton-the.md",
-          "Prospect Avenue": "../entities/people/prospect-avenue.md",
-          "Scranton": "../entities/locations/scranton.md",
-          "homes along Prospect Avenue": "../entities/locations/homes-along-prospect-avenue.md"
+          "Saint Ubaldo": "../entities/people/saint-ubaldo.md",
+          "Lackawanna Energy": "../entities/people/lackawanna-energy.md",
+          "Jessup Both": "../entities/people/jessup-both.md"
         }
       },
       "source": "Wnep",
-      "publishedAt": "2026-12-20T03:56:04",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/free-hot-chocolate-day-holiday-homes-scranton-lackawanna-county/523-4bd97296-2d9b-441d-a94d-8880961a4366",
+      "publishedAt": "2026-12-21T00:19:35",
+      "url": "https://www.wnep.com/article/news/local/lackawanna-county/saint-ubaldo-society-lackawanna-energy-center-join-forces-donate-toys-children-jessup-lackawanna-county/523-7de3079c-ba29-42b6-9240-190f72c70be3",
       "urlToImage": "",
       "duration": 10000,
       "background_gradient": "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)",
       "animation_delay": 0.5
-    },
-    {
-      "id": "short_6",
-      "title": "Community members flock to \"Deck the Branches\" in Scranton",
-      "title_distilled": "Community members flock to \"Deck the Branches\" in Scranton.",
-      "description": "The 100-year-old tradition brings participants together to decorate the tree with bird-friendly ornaments.",
-      "description_distilled": "",
-      "content": "The 100-year-old tradition brings participants together to decorate the tree with bird-friendly ornaments.",
-      "content_distilled": "100-year-old tradition brings participants together to decorate the tree with bird-friendly ornaments.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Scranton The",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/scranton-the.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Scranton The": "../entities/people/scranton-the.md",
-          "Scranton": "../entities/locations/scranton.md"
-        }
-      },
-      "source": "Wnep",
-      "publishedAt": "2026-12-20T00:34:07",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/community-members-flock-deck-branches-scranton-lackawanna-county/523-d126b761-e821-4839-8202-448782ed48c3",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
-      "animation_delay": 0.6000000000000001
-    },
-    {
-      "id": "short_7",
-      "title": "First responders team up with Santa to spread holiday cheer in Scranton",
-      "title_distilled": "First responders team up with Santa to spread holiday cheer in Scranton.",
-      "description": "This is \"Sidewalk Santa's\" seventh year in Scranton.",
-      "description_distilled": "",
-      "content": "This is \"Sidewalk Santa's\" seventh year in Scranton.",
-      "content_distilled": "This is \"Sidewalk Santa's\" seventh year in Scranton.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Sidewalk Santa",
-            "type": "WORK",
-            "confidence": 0.5,
-            "file_path": "../entities/works/movies/sidewalk-santa.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton This",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/scranton-this.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [
-          {
-            "from": "Sidewalk Santa",
-            "to": "Scranton",
-            "type": "LOCATED_IN"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#9C27B0\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Sidewalk</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">WORK</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Sidewalk Santa": "../entities/works/movies/sidewalk-santa.md",
-          "Scranton This": "../entities/people/scranton-this.md",
-          "Scranton": "../entities/locations/scranton.md"
-        }
-      },
-      "source": "Wnep",
-      "publishedAt": "2026-12-20T00:09:31",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/first-responders-team-up-santa-spread-holiday-cheer-scranton-lackawanna-county-police/523-3a756f67-a7b1-4578-a70d-1ecabaf57d56",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
-      "animation_delay": 0.7000000000000001
-    },
-    {
-      "id": "short_8",
-      "title": "Scranton nonprofit hosts free \"Brunch with Santa\" for families in need",
-      "title_distilled": "Scranton nonprofit hosts free \"Brunch with Santa\" for families in need.",
-      "description": "Giving Back to the Community Inc. is making sure 200 children and their families can enjoy a holiday party and have presents waiting for them on Christmas morning.",
-      "description_distilled": "",
-      "content": "Giving Back to the Community Inc. is making sure 200 children and their families can enjoy a holiday party and have presents waiting for them on Christmas morning.",
-      "content_distilled": "Giving Back to the Community Inc.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Giving Back",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/giving-back.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Community Inc",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/community-inc.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Giving B</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Communit</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Giving Back": "../entities/people/giving-back.md",
-          "Community Inc": "../entities/people/community-inc.md",
-          "Scranton": "../entities/locations/scranton.md"
-        }
-      },
-      "source": "Wnep",
-      "publishedAt": "2026-12-19T23:07:36",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/scranton-nonprofit-hosts-free-brunch-santa-families-need-lackawanna-county/523-622a4f1e-4ba2-4510-8b8c-99313bcdf766",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
-      "animation_delay": 0.8
-    },
-    {
-      "id": "short_9",
-      "title": "Dunmore Cemetery holds first Wreaths Across America ceremony",
-      "title_distilled": "Dunmore Cemetery holds first Wreaths Across America ceremony.",
-      "description": "DUNMORE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 The sound of Taps echoed throughout Dunmore Cemetery Saturday, serving as a solemn reminder of those who served our country and the families they left behind. Each year, on the third Saturday of December, wreaths are placed on veterans' graves across the country as part of the nationwide Wreaths Across [...]",
-      "description_distilled": "",
-      "content": "DUNMORE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 The sound of Taps echoed throughout Dunmore Cemetery Saturday, serving as a solemn reminder of those who served our country and the families they left behind. Each year, on the third Saturday of December, wreaths are placed on veterans' graves across the country as part of the nationwide Wreaths Across [...]",
-      "content_distilled": "DUNMORE, LACKAWANNA COUNTY  \u2014 The sound of Taps echoed throughout Dunmore Cemetery Saturday, serving as a solemn reminder of those who served our country and the families they left behind.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Dunmore Cemetery",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/dunmore-cemetery.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Wreaths Across",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/wreaths-across.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WBRE",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Dunmore </text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Wreaths </text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Dunmore Cemetery": "../entities/people/dunmore-cemetery.md",
-          "Wreaths Across": "../entities/people/wreaths-across.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-19T23:31:06",
-      "url": "https://www.2822news.com/news/local-news/dunmore-cemetery-holds-first-wreaths-across-america-ceremony/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)",
-      "animation_delay": 0.9
-    },
-    {
-      "id": "short_10",
-      "title": "Dash Holiday Market helps shoppers with last-minute holiday hustle",
-      "title_distilled": "Dash Holiday Market helps shoppers with last-minute holiday hustle.",
-      "description": "MOOSIC, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Dozens of last-minute shoppers gathered Saturday at The Shoppes at Montage in Moosic for the first-ever Dash Holiday Market. Also known as \u201cProcrastinators Paradise,\u201d the event coincided with Super Saturday, the final Saturday before Christmas and traditionally one of the busiest retail days of the entire holiday shopping season. More [...]",
-      "description_distilled": "",
-      "content": "MOOSIC, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Dozens of last-minute shoppers gathered Saturday at The Shoppes at Montage in Moosic for the first-ever Dash Holiday Market. Also known as \u201cProcrastinators Paradise,\u201d the event coincided with Super Saturday, the final Saturday before Christmas and traditionally one of the busiest retail days of the entire holiday shopping season. More [...]",
-      "content_distilled": "MOOSIC, LACKAWANNA COUNTY  \u2014 Dozens of last-minute shoppers gathered Saturday at The Shoppes at Montage in Moosic for the first-ever Dash Holiday Market.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Dash Holiday",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/dash-holiday.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "The Shoppes",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/the-shoppes.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Procrastinators Paradise",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/procrastinators-paradise.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Super Saturday",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/super-saturday.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WBRE",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [
-          {
-            "from": "Dash Holiday",
-            "to": "The Shoppes",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Dash Holiday",
-            "to": "LACKAWANNA COUNTY",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Dash Holiday",
-            "to": "WBRE",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Dash Holiday",
-            "to": "WYOU",
-            "type": "HELPS",
-            "verb": "helps"
-          },
-          {
-            "from": "Super Saturday",
-            "to": "Dash Holiday",
-            "type": "MEMBER_OF"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Dash Hol</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Shop</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Procrast</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Super Sa</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">HELPS</text><line x1=\"50\" y1=\"110\" x2=\"50\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">MEMBER_OF</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Dash Holiday": "../entities/people/dash-holiday.md",
-          "The Shoppes": "../entities/people/the-shoppes.md",
-          "Procrastinators Paradise": "../entities/people/procrastinators-paradise.md",
-          "Super Saturday": "../entities/people/super-saturday.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-19T23:34:30",
-      "url": "https://www.2822news.com/news/local-news/dash-holiday-market-helps-shoppers-with-last-minute-holiday-hustle/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "animation_delay": 1.0
-    },
-    {
-      "id": "short_11",
-      "title": "Sidewalk Santa tour rolls through Scranton",
-      "title_distilled": "Sidewalk Santa tour rolls through Scranton.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 The seventh annual Sidewalk Santa tour rolled through Scranton this weekend, trading the traditional sleigh for a local trolley. Santa made 11 scheduled stops across the Lackawanna County city to visit neighborhood families and kick off early holiday celebrations in northeastern Pennsylvania. The community event gave children an opportunity to [...]",
-      "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 The seventh annual Sidewalk Santa tour rolled through Scranton this weekend, trading the traditional sleigh for a local trolley. Santa made 11 scheduled stops across the Lackawanna County city to visit neighborhood families and kick off early holiday celebrations in northeastern Pennsylvania. The community event gave children an opportunity to [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 The seventh annual Sidewalk Santa tour rolled through Scranton this weekend, trading the traditional sleigh for a local trolley.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Sidewalk Santa",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/sidewalk-santa.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Pennsylvania",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/pennsylvania.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WBRE",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [
-          {
-            "from": "Pennsylvania",
-            "to": "Scranton",
-            "type": "LOCATED_NEAR"
-          },
-          {
-            "from": "LACKAWANNA COUNTY",
-            "to": "Scranton",
-            "type": "LOCATED_NEAR"
-          },
-          {
-            "from": "WBRE",
-            "to": "Scranton",
-            "type": "OPERATES_IN"
-          },
-          {
-            "from": "WYOU",
-            "to": "Scranton",
-            "type": "OPERATES_IN"
-          }
-        ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Sidewalk</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"250\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"50\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"150\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text><line x1=\"250\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Sidewalk Santa": "../entities/people/sidewalk-santa.md",
-          "Scranton": "../entities/locations/scranton.md",
-          "Pennsylvania": "../entities/locations/pennsylvania.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-19T23:25:34",
-      "url": "https://www.2822news.com/news/local-news/sidewalk-santa-tour-rolls-through-scranton/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-      "animation_delay": 1.0
     }
   ]
 }
