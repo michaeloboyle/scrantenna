@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T11:04:33.023217",
-  "source_file": "../data/daily/scranton_news_2026-12-24.json",
-  "total_shorts": 15,
-  "total_duration": 120,
+  "generated_at": "2026-12-25T11:04:37.363557",
+  "source_file": "../data/daily/scranton_news_2026-12-25.json",
+  "total_shorts": 10,
+  "total_duration": 80,
   "has_svo": false,
   "shorts": [
     {
@@ -539,14 +539,21 @@
     },
     {
       "id": "short_6",
-      "title": "Ongoing construction impacting businesses in downtown Scranton",
-      "title_distilled": "Ongoing construction impacting businesses in downtown Scranton.",
-      "description": "As work continues around downtown Scranton, businesses say they are seeing fewer people shopping due to the construction.",
+      "title": "Lines out the door for Christmas Eve food pickups in Scranton despite the rain",
+      "title_distilled": "Lines out the door for Christmas Eve food pickups in Scranton despite the rain.",
+      "description": "The rainy conditions didn't stop customers from coming out to get their traditional Christmas foods",
       "description_distilled": "",
-      "content": "As work continues around downtown Scranton, businesses say they are seeing fewer people shopping due to the construction.",
-      "content_distilled": "As work continues around downtown Scranton, businesses say they are seeing fewer people shopping due to the construction.",
+      "content": "The rainy conditions didn't stop customers from coming out to get their traditional Christmas foods",
+      "content_distilled": "rainy conditions didn't stop customers from coming out to get their traditional Christmas foods.",
       "graph": {
         "entities": [
+          {
+            "name": "Christmas Eve",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/christmas-eve.md",
+            "resolution_method": "new_entity"
+          },
           {
             "name": "Scranton",
             "type": "LOCATION",
@@ -555,8 +562,14 @@
             "resolution_method": "new_entity"
           }
         ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
+        "relationships": [
+          {
+            "from": "Christmas Eve",
+            "to": "Scranton",
+            "type": "LOCATED_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_IN</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -567,12 +580,13 @@
           "total_relationships": 0
         },
         "entity_files": {
+          "Christmas Eve": "../entities/people/christmas-eve.md",
           "Scranton": "../entities/locations/scranton.md"
         }
       },
       "source": "Wnep",
-      "publishedAt": "2026-12-23T23:44:50",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/frequent-construction-impacting-businesses-in-downtown-scranton-linden-street-adams-avenue/523-5ae8daba-4bed-4881-83a8-b95266bc370a",
+      "publishedAt": "2026-12-24T20:08:39",
+      "url": "https://www.wnep.com/article/life/holidays/lines-out-the-door-for-christmas-eve-food-pickups-despite-the-rain-scranton-lackawanna-county-holiday/523-716fdd5f-290e-4ee1-9605-63f4f1c8e9cb",
       "urlToImage": "",
       "duration": 10000,
       "background_gradient": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
@@ -580,276 +594,19 @@
     },
     {
       "id": "short_7",
-      "title": "Holiday shopping rush underway in Lackawanna County",
-      "title_distilled": "Holiday shopping rush underway in Lackawanna County.",
-      "description": "With Christmas just two days away, shoppers are taking to the stores to grab any last-minute gifts or items they need.",
+      "title": "Roads closed from flooding, downed trees",
+      "title_distilled": "Roads closed from flooding, downed trees.",
+      "description": "Editor\u2019s note: This page is being monitored and updated with new information as it becomes available. (WBRE/WYOU) \u2014 Heavy rainfall and high winds have caused downed trees and flooding across the commonwealth, impacting holiday celebrations for Christmas Eve. The National Weather Service (NWS) announced a flood watch on Wednesday for large portions of Northeastern Pennsylvania [...]",
       "description_distilled": "",
-      "content": "With Christmas just two days away, shoppers are taking to the stores to grab any last-minute gifts or items they need.",
-      "content_distilled": "With Christmas just two days away, shoppers are taking to the stores to grab any last-minute gifts or items they need.",
+      "content": "Editor\u2019s note: This page is being monitored and updated with new information as it becomes available. (WBRE/WYOU) \u2014 Heavy rainfall and high winds have caused downed trees and flooding across the commonwealth, impacting holiday celebrations for Christmas Eve. The National Weather Service (NWS) announced a flood watch on Wednesday for large portions of Northeastern Pennsylvania [...]",
+      "content_distilled": "Editor\u2019s note: This page is being monitored and updated with new information as it becomes available.",
       "graph": {
         "entities": [
           {
-            "name": "Lackawanna County",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Lackawan</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Lackawanna County": "../entities/locations/lackawanna-county.md"
-        }
-      },
-      "source": "Wnep",
-      "publishedAt": "2026-12-23T21:25:10",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/holiday-shopping-rush-underway-in-lackawanna-county-dickson-city/523-d2912d90-b94a-477c-8229-42cf3f4445ce",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
-      "animation_delay": 0.7000000000000001
-    },
-    {
-      "id": "short_8",
-      "title": "Scranton church prepares to serve up dinner and kindness on Christmas Eve",
-      "title_distilled": "Scranton church prepares to serve up dinner and kindness on Christmas Eve.",
-      "description": "The Green Ridge Assembly of God is preparing to serve more than 200 takeout dinners on Christmas Eve.",
-      "description_distilled": "",
-      "content": "The Green Ridge Assembly of God is preparing to serve more than 200 takeout dinners on Christmas Eve.",
-      "content_distilled": "Green Ridge Assembly of God is preparing to serve more than 200 takeout dinners on Christmas Eve.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Green Ridge",
+            "name": "National Weather",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/green-ridge.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Christmas Eve",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/christmas-eve.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Green Ri</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Green Ridge": "../entities/people/green-ridge.md",
-          "Christmas Eve": "../entities/people/christmas-eve.md",
-          "Scranton": "../entities/locations/scranton.md"
-        }
-      },
-      "source": "Wnep",
-      "publishedAt": "2026-12-23T21:09:16",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/scranton-church-prepares-to-serve-up-dinner-and-kindness-on-christmas-eve-lackawanna-county/523-59b4ba11-232f-41c8-b039-f583eca374c0",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
-      "animation_delay": 0.8
-    },
-    {
-      "id": "short_9",
-      "title": "Scranton community keeps Bob Bolus's Christmas dinner tradition alive",
-      "title_distilled": "Scranton community keeps Bob Bolus's Christmas dinner tradition alive.",
-      "description": "Despite the passing of Scranton businessman Bob Bolus, his Christmas tradition endures as friends and volunteers rally to continue the free community dinner.",
-      "description_distilled": "",
-      "content": "Despite the passing of Scranton businessman Bob Bolus, his Christmas tradition endures as friends and volunteers rally to continue the free community dinner.",
-      "content_distilled": "Despite the passing of Scranton businessman Bob Bolus, his Christmas tradition endures as friends and volunteers rally to continue the free community dinner.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Bob Bolus",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/bob-bolus.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Scranton",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/scranton.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Bob Bolu</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Bob Bolus": "../entities/people/bob-bolus.md",
-          "Scranton": "../entities/locations/scranton.md"
-        }
-      },
-      "source": "Wnep",
-      "publishedAt": "2026-12-23T12:58:28",
-      "url": "https://www.wnep.com/article/news/local/lackawanna-county/scranton-community-keeps-bob-boluss-christmas-dinner-tradition-alive/523-981fdb81-ee13-4603-bab6-3e7f33653929",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)",
-      "animation_delay": 0.9
-    },
-    {
-      "id": "short_10",
-      "title": "Family pushes for new Pennsylvania law after dog's health battle",
-      "title_distilled": "Family pushes for new Pennsylvania law after dog's health battle.",
-      "description": "DUNMORE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A Lackawanna County family's fight to save their beloved dog is now turning into a fight to change Pennsylvania Law. 28/22 News Reporter Lynese Swida explains how one dog's medical ordeal could lead to greater protections for pet owners. It's a sound no pet owner ever wants to hear; their [...]",
-      "description_distilled": "",
-      "content": "DUNMORE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A Lackawanna County family's fight to save their beloved dog is now turning into a fight to change Pennsylvania Law. 28/22 News Reporter Lynese Swida explains how one dog's medical ordeal could lead to greater protections for pet owners. It's a sound no pet owner ever wants to hear; their [...]",
-      "content_distilled": "DUNMORE, LACKAWANNA COUNTY  \u2014 A Lackawanna County family's fight to save their beloved dog is now turning into a fight to change Pennsylvania Law.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Pennsylvania Law",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/pennsylvania-law.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "News Reporter",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/news-reporter.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Lynese Swida",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/lynese-swida.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Pennsylvania",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/pennsylvania.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WBRE",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">News Rep</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Lynese S</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Pennsylvania Law": "../entities/people/pennsylvania-law.md",
-          "News Reporter": "../entities/people/news-reporter.md",
-          "Lynese Swida": "../entities/people/lynese-swida.md",
-          "Pennsylvania": "../entities/locations/pennsylvania.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-24T04:33:39",
-      "url": "https://www.2822news.com/news/local-news/family-pushes-for-new-pennsylvania-law-after-dogs-health-battle/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "animation_delay": 1.0
-    },
-    {
-      "id": "short_11",
-      "title": "Pennsylvania Weather: NWS issues Flood Watch through Christmas Eve",
-      "title_distilled": "Pennsylvania Weather: NWS issues Flood Watch through Christmas Eve.",
-      "description": "(WBRE/WYOU) \u2014 The National Weather Service (NWS) announced a large portion of Northeastern Pennsylvania is under a flood watch through Christmas Eve. A flood watch will be in effect from 7:00 p.m. through late Thursday night as the NWS says flooding is possible due to excessive rainfall for the following areas in Northeastern Pennsylvania: Meanwhile, [...]",
-      "description_distilled": "",
-      "content": "(WBRE/WYOU) \u2014 The National Weather Service (NWS) announced a large portion of Northeastern Pennsylvania is under a flood watch through Christmas Eve. A flood watch will be in effect from 7:00 p.m. through late Thursday night as the NWS says flooding is possible due to excessive rainfall for the following areas in Northeastern Pennsylvania: Meanwhile, [...]",
-      "content_distilled": " \u2014 The National Weather Service  announced a large portion of Northeastern Pennsylvania is under a flood watch through Christmas Eve.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Pennsylvania Weather",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/pennsylvania-weather.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Flood Watch",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/flood-watch.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Christmas Eve",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/christmas-eve.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "The National",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/the-national.md",
+            "file_path": "../entities/people/national-weather.md",
             "resolution_method": "new_entity"
           },
           {
@@ -888,6 +645,13 @@
             "resolution_method": "new_entity"
           },
           {
+            "name": "National Weather Service",
+            "type": "ORGANIZATION",
+            "confidence": 0.5,
+            "file_path": "../entities/organizations/national-weather-service.md",
+            "resolution_method": "new_entity"
+          },
+          {
             "name": "NWS",
             "type": "ORGANIZATION",
             "confidence": 0.5,
@@ -897,55 +661,55 @@
         ],
         "relationships": [
           {
-            "from": "Pennsylvania Weather",
-            "to": "Flood Watch",
-            "type": "ANNOUNCED",
-            "verb": "announced"
-          },
-          {
-            "from": "Pennsylvania Weather",
-            "to": "Christmas Eve",
-            "type": "ANNOUNCED",
-            "verb": "announced"
-          },
-          {
-            "from": "Pennsylvania Weather",
+            "from": "National Weather",
             "to": "Northeastern Pennsylvania",
             "type": "ANNOUNCED",
             "verb": "announced"
           },
           {
-            "from": "Pennsylvania Weather",
+            "from": "National Weather",
             "to": "Pennsylvania",
             "type": "ANNOUNCED",
             "verb": "announced"
           },
           {
-            "from": "Flood Watch",
-            "to": "Christmas Eve",
-            "type": "ANNOUNCED",
-            "verb": "announced"
-          },
-          {
-            "from": "Flood Watch",
-            "to": "The National",
-            "type": "ANNOUNCED",
-            "verb": "announced"
-          },
-          {
-            "from": "Flood Watch",
+            "from": "The National Weather Service",
             "to": "Northeastern Pennsylvania",
             "type": "ANNOUNCED",
             "verb": "announced"
           },
           {
-            "from": "Flood Watch",
+            "from": "National Weather Service",
+            "to": "Northeastern Pennsylvania",
+            "type": "ANNOUNCED",
+            "verb": "announced"
+          },
+          {
+            "from": "NWS",
+            "to": "Northeastern Pennsylvania",
+            "type": "ANNOUNCED",
+            "verb": "announced"
+          },
+          {
+            "from": "The National Weather Service",
+            "to": "Pennsylvania",
+            "type": "ANNOUNCED",
+            "verb": "announced"
+          },
+          {
+            "from": "National Weather Service",
+            "to": "Pennsylvania",
+            "type": "ANNOUNCED",
+            "verb": "announced"
+          },
+          {
+            "from": "NWS",
             "to": "Pennsylvania",
             "type": "ANNOUNCED",
             "verb": "announced"
           }
         ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Flood Wa</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Nati</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Northeas</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"150\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"150\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"150\" y1=\"50\" x2=\"250\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"200\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">National</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Northeas</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Pennsylv</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">The Nati</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"50\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"50\" y1=\"110\" x2=\"150\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text><line x1=\"50\" y1=\"110\" x2=\"250\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ANNOUNCED</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -956,48 +720,60 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Pennsylvania Weather": "../entities/people/pennsylvania-weather.md",
-          "Flood Watch": "../entities/people/flood-watch.md",
-          "Christmas Eve": "../entities/people/christmas-eve.md",
-          "The National": "../entities/people/the-national.md",
+          "National Weather": "../entities/people/national-weather.md",
           "Northeastern Pennsylvania": "../entities/people/northeastern-pennsylvania.md",
           "Pennsylvania": "../entities/locations/pennsylvania.md",
           "The National Weather Service": "../entities/organizations/the-national-weather-service.md",
           "WBRE": "../entities/organizations/wbre.md",
           "WYOU": "../entities/organizations/wyou.md",
+          "National Weather Service": "../entities/organizations/national-weather-service.md",
           "NWS": "../entities/organizations/nws.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-23T20:56:21",
-      "url": "https://www.2822news.com/weather/pennsylvania-weather-nws-issues-flood-watch-through-christmas-eve/",
+      "publishedAt": "2026-12-24T22:15:59",
+      "url": "https://www.2822news.com/weather/weather-alerts/roads-closed-from-flooding-downed-trees/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-      "animation_delay": 1.0
+      "background_gradient": "linear-gradient(135deg, #ff8a80 0%, #ea80fc 100%)",
+      "animation_delay": 0.7000000000000001
     },
     {
-      "id": "short_12",
-      "title": "Holiday helpers provide meal for those in need",
-      "title_distilled": "Holiday helpers provide meal for those in need.",
-      "description": "PECKVILLE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Some holiday helpers are making sure those in need have a Christmas dinner. A delicious meal and desert are what Fruits &#38; Roots Community Fridge offered on Wednesday in Peckville. It's all part of the organization's 3rd annual Christmas Dinner Giveaway. Donations came from local restaurant, Vidaro's, and the Bianca [...]",
+      "id": "short_8",
+      "title": "Holiday celebrations underway at Scranton cathedral",
+      "title_distilled": "Holiday celebrations underway at Scranton cathedral.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Parishioners gathered at Saint Peter's Cathedral in Scranton on Christmas Eve as Bishop Joseph Bambera led holiday celebrations bringing families together in faith. The cathedral held a packed 4 p.m. vigil ahead of a midnight Mass scheduled to welcome Christmas Day. The services focused on prayers for peace, love and [...]",
       "description_distilled": "",
-      "content": "PECKVILLE, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Some holiday helpers are making sure those in need have a Christmas dinner. A delicious meal and desert are what Fruits &#38; Roots Community Fridge offered on Wednesday in Peckville. It's all part of the organization's 3rd annual Christmas Dinner Giveaway. Donations came from local restaurant, Vidaro's, and the Bianca [...]",
-      "content_distilled": "PECKVILLE, LACKAWANNA COUNTY  \u2014 Some holiday helpers are making sure those in need have a Christmas dinner.",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Parishioners gathered at Saint Peter's Cathedral in Scranton on Christmas Eve as Bishop Joseph Bambera led holiday celebrations bringing families together in faith. The cathedral held a packed 4 p.m. vigil ahead of a midnight Mass scheduled to welcome Christmas Day. The services focused on prayers for peace, love and [...]",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Parishioners gathered at Saint Peter's Cathedral in Scranton on Christmas Eve as Bishop Joseph Bambera led holiday celebrations bringing families together in faith.",
       "graph": {
         "entities": [
           {
-            "name": "Roots Community",
+            "name": "Saint Peter",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/roots-community.md",
+            "file_path": "../entities/people/saint-peter.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Christmas Dinner",
+            "name": "Christmas Eve",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/christmas-dinner.md",
+            "file_path": "../entities/people/christmas-eve.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Bishop Joseph",
+            "type": "PERSON",
+            "confidence": 0.5,
+            "file_path": "../entities/people/bishop-joseph.md",
+            "resolution_method": "new_entity"
+          },
+          {
+            "name": "Scranton",
+            "type": "LOCATION",
+            "confidence": 0.5,
+            "file_path": "../entities/locations/scranton.md",
             "resolution_method": "new_entity"
           },
           {
@@ -1022,8 +798,24 @@
             "resolution_method": "new_entity"
           }
         ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Roots Co</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
+        "relationships": [
+          {
+            "from": "LACKAWANNA COUNTY",
+            "to": "Scranton",
+            "type": "LOCATED_NEAR"
+          },
+          {
+            "from": "WBRE",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          },
+          {
+            "from": "WYOU",
+            "to": "Scranton",
+            "type": "OPERATES_IN"
+          }
+        ],
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Saint Pe</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Bishop J</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Scranton</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"150\" y1=\"110\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"110\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATED_NEAR</text><line x1=\"250\" y1=\"110\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"110\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">OPERATES_IN</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -1034,50 +826,45 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "Roots Community": "../entities/people/roots-community.md",
-          "Christmas Dinner": "../entities/people/christmas-dinner.md",
+          "Saint Peter": "../entities/people/saint-peter.md",
+          "Christmas Eve": "../entities/people/christmas-eve.md",
+          "Bishop Joseph": "../entities/people/bishop-joseph.md",
+          "Scranton": "../entities/locations/scranton.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
           "WBRE": "../entities/organizations/wbre.md",
           "WYOU": "../entities/organizations/wyou.md"
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-23T23:41:28",
-      "url": "https://www.2822news.com/news/local-news/holiday-helpers-provide-meal-for-those-in-need/",
+      "publishedAt": "2026-12-25T04:10:03",
+      "url": "https://www.2822news.com/news/holiday-celebrations-underway-at-scranton-cathedral/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-      "animation_delay": 1.0
+      "background_gradient": "linear-gradient(135deg, #82b1ff 0%, #b388ff 100%)",
+      "animation_delay": 0.8
     },
     {
-      "id": "short_13",
-      "title": "Christmas day dinner continues in honor of its founder",
-      "title_distilled": "Christmas day dinner continues in honor of its founder.",
-      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local Christmas tradition is gearing up to go on even after the death of its founder. It has brought thousands of people together on the holiday for three decades. Final preparations are underway for the holiday staple in West Scranton, the 33rd Bob Bolus Christmas Day Dinner. \"Getting to [...]",
+      "id": "short_9",
+      "title": "Take-out dinner event gives out meals on Christmas Eve",
+      "title_distilled": "Take-out dinner event gives out meals on Christmas Eve.",
+      "description": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Green Ridge Assembly of God hosted its fourth annual Christmas Eve take-out dinner in Scranton on Thursday, welcoming local community members to pick up a holiday meal. More than 200 people pre-registered to receive the dinner, which included ham, sweet potatoes, green beans and dessert. Organizers said the giveaway is [...]",
       "description_distilled": "",
-      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A local Christmas tradition is gearing up to go on even after the death of its founder. It has brought thousands of people together on the holiday for three decades. Final preparations are underway for the holiday staple in West Scranton, the 33rd Bob Bolus Christmas Day Dinner. \"Getting to [...]",
-      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 A local Christmas tradition is gearing up to go on even after the death of its founder.",
+      "content": "SCRANTON, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 Green Ridge Assembly of God hosted its fourth annual Christmas Eve take-out dinner in Scranton on Thursday, welcoming local community members to pick up a holiday meal. More than 200 people pre-registered to receive the dinner, which included ham, sweet potatoes, green beans and dessert. Organizers said the giveaway is [...]",
+      "content_distilled": "SCRANTON, LACKAWANNA COUNTY  \u2014 Green Ridge Assembly of God hosted its fourth annual Christmas Eve take-out dinner in Scranton on Thursday, welcoming local community members to pick up a holiday meal.",
       "graph": {
         "entities": [
           {
-            "name": "West Scranton",
+            "name": "Christmas Eve",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/west-scranton.md",
+            "file_path": "../entities/people/christmas-eve.md",
             "resolution_method": "new_entity"
           },
           {
-            "name": "Bob Bolus",
+            "name": "Green Ridge",
             "type": "PERSON",
             "confidence": 0.5,
-            "file_path": "../entities/people/bob-bolus.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "Christmas Day Dinner",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/christmas-day-dinner.md",
+            "file_path": "../entities/people/green-ridge.md",
             "resolution_method": "new_entity"
           },
           {
@@ -1111,12 +898,12 @@
         ],
         "relationships": [
           {
-            "from": "Christmas Day Dinner",
-            "to": "SCRANTON",
+            "from": "Green Ridge",
+            "to": "Christmas Eve",
             "type": "MEMBER_OF"
           }
         ],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">West Scr</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Bob Bolu</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"250\" y1=\"50\" x2=\"50\" y2=\"110\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">MEMBER_OF</text></svg>",
+        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Christma</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Green Ri</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">SCRANTON</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"250\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"250\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><line x1=\"150\" y1=\"50\" x2=\"50\" y2=\"50\" stroke=\"white\" stroke-width=\"1\" opacity=\"0.7\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">MEMBER_OF</text></svg>",
         "method": "rule_based_with_obsidian",
         "confidence": 0.5,
         "vault_statistics": {
@@ -1127,9 +914,8 @@
           "total_relationships": 0
         },
         "entity_files": {
-          "West Scranton": "../entities/people/west-scranton.md",
-          "Bob Bolus": "../entities/people/bob-bolus.md",
-          "Christmas Day Dinner": "../entities/people/christmas-day-dinner.md",
+          "Christmas Eve": "../entities/people/christmas-eve.md",
+          "Green Ridge": "../entities/people/green-ridge.md",
           "SCRANTON": "../entities/locations/scranton.md",
           "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
           "WBRE": "../entities/organizations/wbre.md",
@@ -1137,85 +923,12 @@
         }
       },
       "source": "Wbre",
-      "publishedAt": "2026-12-23T22:53:46",
-      "url": "https://www.2822news.com/news/local-news/christmas-day-dinner-continues-in-honor-of-its-founder/",
+      "publishedAt": "2026-12-25T04:07:06",
+      "url": "https://www.2822news.com/news/local-news/take-out-dinner-event-gives-out-meals-on-christmas-eve/",
       "urlToImage": "",
       "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-      "animation_delay": 1.0
-    },
-    {
-      "id": "short_14",
-      "title": "Two injured after pickup truck rams into home",
-      "title_distilled": "Two injured after pickup truck rams into home.",
-      "description": "MILL HALL, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A pickup truck crashed into a home in Mill Hall on Tuesday night, leaving a gaping hole in the residence and injuring two people. The collision occurred around 8 p.m. on West Church Street in Clinton County. The impact caused major damage to the house heading into the holidays, [...]",
-      "description_distilled": "",
-      "content": "MILL HALL, LACKAWANNA COUNTY (WBRE/WYOU) \u2014 A pickup truck crashed into a home in Mill Hall on Tuesday night, leaving a gaping hole in the residence and injuring two people. The collision occurred around 8 p.m. on West Church Street in Clinton County. The impact caused major damage to the house heading into the holidays, [...]",
-      "content_distilled": "MILL HALL, LACKAWANNA COUNTY  \u2014 A pickup truck crashed into a home in Mill Hall on Tuesday night, leaving a gaping hole in the residence and injuring two people.",
-      "graph": {
-        "entities": [
-          {
-            "name": "Mill Hall",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/mill-hall.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "West Church",
-            "type": "PERSON",
-            "confidence": 0.5,
-            "file_path": "../entities/people/west-church.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "LACKAWANNA COUNTY",
-            "type": "LOCATION",
-            "confidence": 0.5,
-            "file_path": "../entities/locations/lackawanna-county.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WBRE",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wbre.md",
-            "resolution_method": "new_entity"
-          },
-          {
-            "name": "WYOU",
-            "type": "ORGANIZATION",
-            "confidence": 0.5,
-            "file_path": "../entities/organizations/wyou.md",
-            "resolution_method": "new_entity"
-          }
-        ],
-        "relationships": [],
-        "svg": "<svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" class=\"graph-svg\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">Mill Hal</text><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#FF6B6B\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">West Chu</text><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">PERSON</text><circle cx=\"250\" cy=\"50\" r=\"20\" fill=\"#45B7D1\" stroke=\"white\" stroke-width=\"2\"/><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">LACKAWAN</text><text x=\"250\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">LOCATION</text><circle cx=\"50\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"50\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WBRE</text><text x=\"50\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text><circle cx=\"150\" cy=\"110\" r=\"20\" fill=\"#4ECDC4\" stroke=\"white\" stroke-width=\"2\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" fill=\"white\" font-size=\"10\" font-weight=\"bold\">WYOU</text><text x=\"150\" y=\"145\" text-anchor=\"middle\" fill=\"white\" font-size=\"8\">ORGANIZATION</text></svg>",
-        "method": "rule_based_with_obsidian",
-        "confidence": 0.5,
-        "vault_statistics": {
-          "total_entities": 0,
-          "by_type": {},
-          "high_confidence": 0,
-          "low_confidence": 0,
-          "total_relationships": 0
-        },
-        "entity_files": {
-          "Mill Hall": "../entities/people/mill-hall.md",
-          "West Church": "../entities/people/west-church.md",
-          "LACKAWANNA COUNTY": "../entities/locations/lackawanna-county.md",
-          "WBRE": "../entities/organizations/wbre.md",
-          "WYOU": "../entities/organizations/wyou.md"
-        }
-      },
-      "source": "Wbre",
-      "publishedAt": "2026-12-23T22:46:48",
-      "url": "https://www.2822news.com/news/two-injured-after-pickup-truck-rams-into-home/",
-      "urlToImage": "",
-      "duration": 10000,
-      "background_gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
-      "animation_delay": 1.0
+      "background_gradient": "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)",
+      "animation_delay": 0.9
     }
   ]
 }
